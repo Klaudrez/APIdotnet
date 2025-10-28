@@ -1,0 +1,11 @@
+**/.git
+**/.dockerignore
+**/.gitignore
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/Dockerfile*
+**/docker-compose*
+**/.env
+**/README.md
